@@ -1,0 +1,54 @@
+nav{
+    display: flex;
+    align-items: center;
+    h4{
+    font-family: Inter;
+font-weight: 400;
+font-size: 26px;
+color: #FFFFFF;
+line-height: 100%;
+letter-spacing: 0px;
+vertical-align: middle;
+}
+h1{
+    font-family: Rufina;
+font-weight: 700;
+font-size: 148px;
+line-height: 152px;
+letter-spacing: 0px;
+color: #FFFFFF;
+}
+p{
+    font-family: Lato;
+font-weight: 400;
+font-size: 24px;
+color: #FFFFFF;
+line-height: 140%;
+letter-spacing: 2%;
+
+}
+
+        background-color: #233000;
+    justify-content: space-between;
+    padding: 46px 105px;
+    .logo{
+        display: flex;
+        align-items: center;
+        gap: 45px;
+    }
+    .btn{
+        display: flex;
+        align-items: center;
+        gap: 26px;
+        button{
+color: #FFFFFF;
+font-weight: 700;
+font-size: 32px;
+line-height: 48px;
+letter-spacing: 0px;
+background: none;
+padding: 20px 40px;
+border: 2px solid #FFFFFF;
+        }
+    }
+}

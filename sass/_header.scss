@@ -1,0 +1,50 @@
+header{
+    padding: 102px 108px;h4{
+    font-family: Inter;
+font-weight: 400;
+font-size: 26px;
+color: #FFFFFF;
+line-height: 100%;
+letter-spacing: 0px;
+vertical-align: middle;
+}
+h1{
+    font-family: Rufina;
+font-weight: 700;
+font-size: 148px;
+line-height: 152px;
+letter-spacing: 0px;
+color: #FFFFFF;
+}
+p{
+    font-family: Lato;
+font-weight: 400;
+font-size: 24px;
+color: #FFFFFF;
+line-height: 140%;
+letter-spacing: 2%;
+
+}
+ 
+    .headtext{
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+    }
+    .headimg{
+        position: absolute;
+        margin-top: -440px;
+        z-index: -1;
+        margin-left: 550px;
+    }
+    .headimg1{
+        position: absolute;
+        margin-top:370px;
+        margin-left: 200px;
+    }
+    .scrol{
+        position: absolute;
+        margin-top: 40px;
+  
+    }
+}

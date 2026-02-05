@@ -1,0 +1,493 @@
+nav {
+  display: flex;
+  align-items: center;
+}
+nav h4 {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 26px;
+  color: #FFFFFF;
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+}
+nav h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 148px;
+  line-height: 152px;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+}
+nav p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  color: #FFFFFF;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+nav {
+  background-color: #233000;
+  justify-content: space-between;
+  padding: 46px 105px;
+}
+nav .logo {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+nav .btn {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+nav .btn button {
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  background: none;
+  padding: 20px 40px;
+  border: 2px solid #FFFFFF;
+}
+
+header {
+  padding: 102px 108px;
+}
+header h4 {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 26px;
+  color: #FFFFFF;
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+}
+header h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 148px;
+  line-height: 152px;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+}
+header p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  color: #FFFFFF;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+header .headtext {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+header .headimg {
+  position: absolute;
+  margin-top: -440px;
+  z-index: -1;
+  margin-left: 550px;
+}
+header .headimg1 {
+  position: absolute;
+  margin-top: 370px;
+  margin-left: 200px;
+}
+header .scrol {
+  position: absolute;
+  margin-top: 40px;
+}
+
+input {
+  width: 396px;
+  height: 96px;
+  opacity: 1;
+  border-width: 2px;
+  padding-top: 30px;
+  padding-right: 40px;
+  padding-bottom: 30px;
+  padding-left: 40px;
+  gap: 12px;
+  border: 2px solid #000000;
+  background: none;
+}
+
+input::placeholder {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  column-rule-color: #000000;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+
+.green {
+  border: none;
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 32px;
+  color: white;
+  line-height: 48px;
+  letter-spacing: 0px;
+  width: 294px;
+  height: 88px;
+  top: 771px;
+  left: 788px;
+  opacity: 1;
+  border-width: 2px;
+  padding-top: 20px;
+  padding-right: 46px;
+  padding-bottom: 20px;
+  padding-left: 46px;
+  gap: 10px;
+  background-color: #233000;
+}
+
+.green1 {
+  border: none;
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 32px;
+  color: white;
+  height: 96px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  width: 294px;
+  height: 88px;
+  top: 771px;
+  left: 788px;
+  opacity: 1;
+  border-width: 2px;
+  padding-top: 20px;
+  padding-right: 46px;
+  padding-bottom: 20px;
+  padding-left: 46px;
+  gap: 10px;
+  background-color: #5E6600;
+}
+
+.first {
+  padding: 130px 58px;
+  background-color: #233000;
+  margin-top: 700px;
+  display: flex;
+}
+.first h4 {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 26px;
+  color: #FFFFFF;
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+}
+.first h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 148px;
+  line-height: 152px;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+}
+.first p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  color: #FFFFFF;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+.first {
+  justify-content: space-between;
+}
+.first .card {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+.first .card h2 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 68px;
+  color: white;
+  line-height: 84px;
+  margin-bottom: 24px;
+  letter-spacing: 0px;
+}
+
+.second {
+  background-color: white;
+  padding: 100px 38px;
+  display: flex;
+  flex-direction: column;
+  gap: 108px;
+}
+.second .cards {
+  display: flex;
+  justify-content: space-between;
+}
+.second .cards .price img {
+  width: 650px;
+}
+
+.third {
+  background-color: #EBF0E4;
+  padding: 1px 30px;
+  padding-top: 200px;
+  display: flex;
+  align-items: start;
+  gap: 60px;
+}
+.third .leaf1 {
+  position: absolute;
+  margin-top: -120px;
+}
+.third .thirdimg img {
+  width: 900px;
+}
+.third .thirdtext {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.third .leaf2 {
+  position: absolute;
+  margin-top: 430px;
+  margin-left: 900px;
+}
+
+.four {
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 200px 50px;
+}
+.four .card {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 39px;
+}
+.four h2 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 64px;
+  letter-spacing: 0px;
+  text-align: center;
+}
+
+.five {
+  display: flex;
+  align-items: center;
+  background-color: #FFFFFF;
+  gap: 100px;
+  padding: 130px 70px;
+}
+.five .cardimg img {
+  width: 600px;
+}
+.five .card {
+  flex-direction: column;
+  gap: 60px;
+  display: flex;
+}
+.five .cardtext {
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+}
+
+.six {
+  background-color: #EBF0E4;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 133px;
+  padding: 254px 100px;
+}
+.six .sixinput {
+  display: flex;
+  justify-content: space-between;
+}
+.six .sixtext {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.seven {
+  background-color: #FFFFFF;
+  padding: 128px 100px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 126px;
+}
+.seven .seventext {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.seven .sevenimg {
+  align-items: center;
+  justify-content: space-between;
+  display: flex;
+}
+.seven .sevenimg img {
+  width: 400px;
+}
+
+.eight {
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 86px;
+  padding: 118px 150px;
+}
+.eight .eightimg {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  padding: 162px 50px;
+}
+footer .contact {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+footer h4 {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 26px;
+  color: #FFFFFF;
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+}
+footer p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  color: #FFFFFF;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+footer input {
+  border: 2px solid #FFFFFF;
+}
+footer input input {
+  width: 396px;
+  height: 96px;
+  opacity: 1;
+  border-width: 2px;
+  padding-top: 30px;
+  padding-right: 40px;
+  padding-bottom: 30px;
+  padding-left: 40px;
+  gap: 12px;
+  background: none;
+}
+footer input::placeholder {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  color: #fff;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+
+.end {
+  display: flex;
+  align-items: center;
+}
+.end p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  color: #FFFFFF;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+.end {
+  padding: 58px 100px;
+  justify-content: space-between;
+}
+
+.line img {
+  margin-bottom: 20px;
+  width: 1510px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  background-color: #233000;
+}
+
+h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 108px;
+  color: #000000;
+  line-height: 120px;
+  letter-spacing: 0px;
+}
+
+p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  color: #4D4D4D;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+
+.text {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 176px 138px;
+  gap: 20px;
+}
+.text .leaf {
+  position: absolute;
+  margin-top: -175px;
+  margin-left: 480px;
+}
+
+h2 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 68px;
+  color: #000000;
+  line-height: 84px;
+  letter-spacing: 0px;
+}
+
+h4 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 48px;
+  color: #000000;
+  line-height: 64px;
+  letter-spacing: 0px;
+}
+
+/*# sourceMappingURL=main.css.map */
